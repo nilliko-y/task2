@@ -1,0 +1,77 @@
+.wrapper {
+  margin: 0 auto;
+  width: 1200px;
+}
+.main {
+  margin-top: 50px;
+  padding: 20px;
+  background-color: #f4f4f4;
+}
+.main table {
+  border-collapse: collapse;
+}
+.main table thead {
+  background-color: skyblue;
+}
+.main table thead tr {
+  height: 50px;
+}
+.main table thead .title {
+  width: 480px;
+}
+.main table thead .chnlName,
+.main table thead .sender,
+.main table thead .status,
+.main table thead .lastTime {
+  width: 180px;
+}
+.main table tbody tr {
+  height: 70px;
+}
+.main table tbody td:first-child {
+  padding: 0 10px;
+  text-align: left;
+}
+.main table tbody td:first-child a {
+  display: inline-block;
+  width: 480px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.main table tbody td:first-child a:hover {
+  color: blue;
+  text-decoration: underline;
+  text-decoration-color: blue;
+}
+.main table tbody td:not(:first-child) {
+  text-align: center;
+}
+.main table tbody .status {
+  color: red;
+}
+.main .nav {
+  margin-top: 50px;
+  justify-self: center;
+}
+.main .nav ul {
+  display: flex;
+}
+.main .nav ul li {
+  margin: 0 3px;
+  padding: 5px 12px;
+  border: 1px solid rgba(180, 180, 180, 0.5);
+  cursor: pointer;
+  color: #323c96;
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+}
+.main .nav ul .no {
+  color: rgba(180, 180, 180, 0.5);
+}
+.main .nav ul .active {
+  background-color: #5050b4;
+  color: #ffffff;
+}

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/bootstrap.min.css">
+  <link rel="stylesheet" href="./css/detail.css">
+</head>
+<body>
+  <div class="main wrapper">
+    <div class="letter">
+      <h3>来信详情</h3>
+      <div class="details">
+        <div class="letterTitle">
+          <span>信件标题：</span>
+          <p class="title"></p>
+        </div>
+        <div class="inf">
+          <div class="uname">
+            <span>来信人：</span>
+            <p class="sender"></p>
+          </div>
+          <div class="time">
+            <span>提交时间：</span>
+            <p class="postTime"></p>
+          </div>
+        </div>
+        <div class="letterContent">
+          <span>信件内容：</span>
+          <p class="content"></p>
+        </div>
+      </div>
+    </div>
+    <div class="answer">
+      <h3>回复详情</h3>
+      <div class="details">
+        <div class="inf">
+          <div class="uname">
+            <span>回复处室：</span>
+            <p class="repOrg"></p>
+          </div>
+          <div class="time">
+            <span>回复时间：</span>
+            <p class="repTime"></p>
+          </div>
+        </div>
+        <div class="letterContent">
+          <span>回复内容：</span>
+          <p class="repContent"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">未找到信件</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p>该信件不存在或被删除</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary">返回列表</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./js/jquery-3.7.1.min.js"></script>
+  <script src="./js/bootstrap.min.js"></script>
+  <script src="https://cdn.bootcdn.net/ajax/libs/axios/1.2.0/axios.min.js"></script>
+  <script src="./js/detail.js"></script>
+</body>
+</html>

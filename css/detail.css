@@ -1,0 +1,87 @@
+.wrapper {
+  margin: 0 auto;
+  width: 1200px;
+}
+.main {
+  margin-top: 50px;
+  padding: 20px;
+  background-color: #f4f4f4;
+}
+.main .letter,
+.main .answer {
+  margin: 20px 10px;
+}
+.main .letter h3,
+.main .answer h3 {
+  margin: 15px 10px;
+  font-weight: 700;
+  font-size: 25px;
+}
+.main .letter .details,
+.main .answer .details {
+  border-top: 3px solid #6c8bba;
+}
+.main .letter .details .letterTitle,
+.main .answer .details .letterTitle,
+.main .letter .details .inf,
+.main .answer .details .inf,
+.main .letter .details .letterContent,
+.main .answer .details .letterContent {
+  display: flex;
+  border: 1px solid #c8c8c8;
+  border-top: none;
+}
+.main .letter .details .letterTitle .uname,
+.main .answer .details .letterTitle .uname,
+.main .letter .details .inf .uname,
+.main .answer .details .inf .uname,
+.main .letter .details .letterContent .uname,
+.main .answer .details .letterContent .uname {
+  display: flex;
+  flex: 2;
+}
+.main .letter .details .letterTitle .time,
+.main .answer .details .letterTitle .time,
+.main .letter .details .inf .time,
+.main .answer .details .inf .time,
+.main .letter .details .letterContent .time,
+.main .answer .details .letterContent .time {
+  display: flex;
+  flex: 3;
+}
+.main .letter .details .letterTitle .time span,
+.main .answer .details .letterTitle .time span,
+.main .letter .details .inf .time span,
+.main .answer .details .inf .time span,
+.main .letter .details .letterContent .time span,
+.main .answer .details .letterContent .time span {
+  border-left: 1px solid #c8c8c8;
+}
+.main .letter .details span,
+.main .answer .details span {
+  display: flex;
+  width: 200px;
+  justify-content: center;
+  align-items: center;
+  border-right: 1px solid #c8c8c8;
+  background-color: #e9e9e9;
+}
+.main .letter .details p,
+.main .answer .details p {
+  display: flex;
+  margin-bottom: 0;
+  padding: 10px 0;
+  padding-left: 20px;
+  align-items: center;
+  line-height: 60px;
+}
+.main .letter .details .content,
+.main .answer .details .content {
+  flex: 1;
+}
+.main .letter .details .repContent,
+.main .answer .details .repContent {
+  flex: 1;
+  font-size: 14px;
+  line-height: 40px;
+}
